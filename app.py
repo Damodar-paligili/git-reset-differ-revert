@@ -1,1 +1,1 @@
-my pincode is 524001
+my pincode is 000000
